@@ -1,5 +1,5 @@
 // 通信が切れていても開けるように（先にネット、だめなら保存してある版）
-const CACHE = 'photo-toolbox-v2';
+const CACHE = 'photo-toolbox-v3';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
