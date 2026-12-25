@@ -8,9 +8,9 @@ const back = document.getElementById('back');
 let unmount = null;
 
 function home() {
-  title.textContent = '写真の道具箱';
+  title.textContent = 'Lenskit';
   back.hidden = true;
-  document.title = '写真の道具箱';
+  document.title = 'Lenskit';
   main.replaceChildren(
     h('p', { class: 'lead' }, '写真は端末の中だけで処理します。どこにも送りません。'),
     h('div', { class: 'tool-grid' }, TOOLS.map(t =>
@@ -28,7 +28,7 @@ async function route() {
   const tool = TOOLS.find(t => t.id === id);
   if (!tool) return home();
   title.textContent = tool.title;
-  document.title = `${tool.title}｜写真の道具箱`;
+  document.title = `${tool.title}｜Lenskit`;
   back.hidden = false;
   main.replaceChildren(h('div', { class: 'loading' }, '読み込み中…'));
   try {

@@ -1,6 +1,6 @@
 {
-  "name": "写真の道具箱",
-  "short_name": "写真の道具箱",
+  "name": "Lenskit",
+  "short_name": "Lenskit",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
