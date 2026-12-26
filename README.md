@@ -42,3 +42,6 @@ sw.js                 通信がなくても開けるように
 新しい道具を足すとき：`js/tools/新しい道具.js` を作り、`registry.js` に `{ id, icon, title, desc, load: () => import('./新しい道具.js') }` を足す。写真の読み込み・書き出し・保存は `js/lib/` の部品をそのまま使う。
 
 設定（選んだデザインなど）は端末の中（localStorage）に保存する。
+
+## 動き
+全アプリ共通の動き（https://quruquruyuki.github.io/motion/）を読み込んでいます。ボタンの押し心地、読み込み中の文字、一覧の出方などが自動でつきます。止めたいときは `<html data-motion="off">`。
